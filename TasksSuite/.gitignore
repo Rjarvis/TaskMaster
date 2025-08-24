@@ -1,0 +1,54 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Visual Studio
+.vs/
+*.dbmdl
+*.jfm
+*.pdb
+*.opendb
+
+# Logs
+*.log
+
+# Packages
+*.nupkg
+*.snupkg
+packages/
+*.lock.json
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish profiles
+*.pubxml
+*.publishproj
+
+# Sensitive files
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Entity Framework
+Migrations/
+
+# Rider / JetBrains
+.idea/
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
